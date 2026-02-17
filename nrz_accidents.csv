@@ -1,0 +1,49 @@
+Id;Date;Peg;Place ;Area;Time ;Train_number;acc_type;Direction;Loco_no;Cause;Category;Date_line_opened;Total_time line blocked (Mins);Driver;Railway_Number;Costs of accident $;Disciplinary Action/Training;Crew_Number;FATALITIES;INJURIES;PAIC REPORTS
+1;2023/01/01;145;Mukwakwe-Mukuvi ;Midlands;02:00:00;832;Service;up;3013;Defective track;Tracks;02.01.23;870;Zhou ;427243;;;;;;
+2;2023/01/01;145;Mukwakwe-Mukuvi ;Midlands;11:50:00;832;Service;up;3013;Defective track;Tracks;02.01.23;285;Zhou ;427243;;;;;;
+3;2023/01/03;715-712;Ntabazinduna-Mbembesi;Southern;14:35:00;45;Service;down;1041;Kickout;Tracks;04.01.23;1545;Matembudze ;426406;;;;;;
+4;2023/01/25;;Warren Park (Mt Hampden-Lochinvar);Eastern;11:45:00;451;Service;down;1007;Track covered with sand;Tracks;25.01.23;345;Denge ;397467;;;;;;
+;;;;;;;;;;;;;3045;;;;;;;;
+5;2023/02/03;62.3;Chomvuri-Adams ;Midlands;09:35:00;552;Service;up;3018;Defective track;Tracks;04.02.23;2485;Munangi ;390325;;;;;;PAIC REPORT SUBMITTED 
+6;2023/02/03;49.2;Hambakwe siding ;Midlands;23:50:00;0;Ballast;ballast;2109;Sharp flange ;Traction;04.02.23;1840;Chale ;462693;;;;;;PAIC REPORT SUBMITTED 
+;;;;;;;;;;;;;4325;;;;;;;;
+7;2023/03/18;114;ZDB-BRS;Midlands;12:30:00;511;Service;down;34-226;Bad slack;Tracks;19.03.23;1200;Zimudzi ;422031;;;;;;
+8;2023/03/25;;Rutenga station;Midlands;14:45:00;827;Service;down;2102;Collision;Traffic;26.03.23;990;Chipato ;424547;;;;;3;PAIC REPORT SUBMITTED 
+9;2023/03/25;;Rutenga station;Midlands;14:45:00;552;Service;up;3018;Collision;Traffic;26.03.23;990;Munungu ;352444;;;;;3;PAIC REPORT SUBMITTED 
+10;2023/04/08;;Selous (Kadoma -Norton);Eastern;01:00:00;25;Service;down;1015;Points not fully home ;Tracks/Traffic;09.04.23;1500;Masinire ;423632;;;;;;
+;;;;;;;;;;;;;1500;;;;;;;;
+11;2023/05/07;;Lundi bridge Triangle;Midlands;16:30:00;0;Ballast;ballast;;Load shifting ;Traffic;08.05.23;1080;Chakauya ;405647;;;;;;
+12;2023/05/21;6.2;Mut - Machipanda;Eastern;22:45:00;500;Mp Shuttle;up;34-853;Stiff bogie ;Traction;22.05.23;1155;Mapuranga ;427855;;;;;;
+;;;;;;;;;;;;;2235;;;;;;;;
+13;2023/06/04;7.7;Mut - Machipanda ;Eastern;11:45:00;504;Service;up;34-853;Stiff bogie ;Traction;04.06.23;615;Surumete ;369437;;;;;;
+14;2023/06/16;;Zaloba Siding -Mainline;Midlands;12:15:00;26;Service;up;36-096;Bad slack ;Tracks;17.06.23;1605;Tshuma ;425258;;;;;;trains 25, 631, 617 Du cancelled 
+15;2023/06/23;5;5 km peg Nandi-Mkwasine ;Midlands;13:30:00;74;Service;up;1044;Load shifting ;Traction;24.06.23;1420;Mavesere ;439079;;;;;;27 hrs 30 mins blockage-
+16;2023/06/30;0.5;Mutare-Machipanda;Eastern;18:40:00;507;Service;up;34-853;Defective wagon ;Traction;03.07.23;3210;Chibharo ;391793;;;;;;
+;;;;;;;;;;;;;6850;;;;;;;;
+17;2023/07/02;52;Adams-Hambakwe;Midlands;15:25:00;552;Service;up;3013;Defective bogie;Traction;03.07.23;515;Makoni;;;;;;;
+18;2023/07/06;64;Adams-Chomvuri;Midlands;14:00:00;827;Service;down;34-612;Load jerking;Traffic;07.06.23;900;Matembudze ;426406;;;;;;
+19;2023/07/22;3.5;Hapelts-Somabhula;Midlands;11:00:00;552;Service;up;3013;Broken axle ;Traction;23.07.23;1920;Chale ;462693;;;;;;
+;;;;;;;;;;;;;3335;;;;;;;;
+20;2023/08/01;;Du flyover Dabuka;Midlands;09:15:00;629;Service;down;3012;Defective wagon;Traction;02.08.23;780;Sibanda ;422044;;;;;;
+21;2023/08/07;1089.5;Tajintuda -Hwange ;Southern;13:10:00;23;Service;down;2102;Defective bogie;Traction;07.08.23;290;Tshuma ;439668;;;;;;
+22;2023/08/09;1097;Thomson Junction;Southern;06:00:00;932;Service;up;2102;Fishplate vandalised ;Tracks;09.08.23;640;Kangwaru ;462415;;;;;;
+23;2023/08/24;;Cement Station ;Southern;22:05:00;718;Service;up;3013;Poor train handling;Traffic;29.08.23;865;Muzondi ;435992;;;;;;
+24;2023/08/26;Deli;Deli ;Southern;04:55:00;926;Service;up;;Points not fully home;Tracks/Traffic;26.08.23;890;Tshuma ;428365;;;;;;
+;;;;;;;;;;;;;3465;;;;;;;;
+25;2023/09/24;104;104 km peg ZDB-CPF;Midlands;14:50:00;832;Service;up;3012;Defective wagon;Traction;;;Giwa ;394114;;;;;;
+26;2023/09/26;;Daisyfield facing points;Southern;02:50:00;793;Service;down;1002;Points not fully home;Tracks/Traffic;26.09.23;760;Jiri ;361673;;;;;;
+;;;;;;;;;;;;;760;Jiri ;361674;;;;;;
+27;2023/10/02;730-731;Cement-Heany;Southern;20:25:00;401;Rovos;down;;Stiff bogie ;Traction;03.10.23;600;Pvt Crews;;;;;;;
+28;2023/10/03;;Hambakwe BLI;Midlands;22:00:00;708;Service;up;34-226;Defective wagon;Traction;04.10.23;420;Munhunga ;352444;;;;;;
+29;2023/10/03;165.5;Negove-Nenga;Midlands;12:20:00;835;Service;down;3013;Defective wagon;Traction;04.10.23;1140;;;;;;;;
+30;2023/10/16;;Triangle ;Midlands;17:55:00;0;Ballast;ballast;1051;Load shifting ;Traffic;16.10.23;;;;;;;;;
+;;;;;;;;;;;;;1140;;;;;;;;
+31;2023/11/03;63.9;Adams-Chomvuri ;Midlands;13:30:00;532;Service;down;1044;Load jerking ;Traffic;04.11.23;1530;Gopo ;467135;;;;;;
+32;2023/11/14;66;Adams-Chomvuri ;Midlands;05:10:00;527;Service;down;1044;Bad slack ;Tracks;15.11.23;2330;Mandityira ;370824;;;;;;
+33;2023/11/22;;MH Level crossing ;Eastern;02:40:00;454;Service;up;1004;Track covered with sand;Tracks;22.11.23;980;Mavhura ;425533;;;;;;
+34;2023/11/22;54;Triangle ;Midlands;14:20:00;0;Ballast;blst;1051;Kick out ;Tracks;22.11.23;445;Dera ;486174;;;;;;
+;;;;;;;;;;;;;5285;;;;;;;;
+35;2023/12/01;493;Saamwari-Sherwood;Midlands;15:10:00;33;Service;down;3021;Kick out ;Tracks;02.12.23;1030;Katerere ;435561;;;;;;
+36;2023/12/05;228.6;Dros-Rusaza ;Midlands;13:45:00;835;Service;down;2102;Load shifting ;Traffic;11.12.23;8985;Sibiya ;427560;;;;;;
+37;2023/12/18;69.8;Chomvuri -Bannockburn;Midlands;11:55:00;551;Service;down;3013;Kick out ;Tracks;22.12.23;5960;Sibiya ;427560;;;;;;
+38;2023/12/21;5;Mut-Machipanda ;Eastern;12:30:00;502;Service;up;34-840;Faulty bogie ;Traction;;15975;Imbayago ;395702;;;;;;
